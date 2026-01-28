@@ -32,4 +32,4 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 ## 8. Contact Us
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.
 
-[User to provide contact email, e.g., support@braingate.app]
+[zoujinhe@gmail.com]
